@@ -2,7 +2,7 @@
 
 Statistics dashboard for national "What? Where? When?" (ЧГК) championships across 25 countries.
 
-**Live site: [imangulova.github.io/chgk-worldwide](https://imangulova.github.io/chgk-worldwide/)**
+**Live site: [imangulov.uk/chgk-worldwide](https://imangulov.uk/chgk-worldwide/)**
 
 ## Features
 
